@@ -1,6 +1,6 @@
 import sys
 
-import pygame
+import python -m pip install pygame
 
 pygame.init()
 
